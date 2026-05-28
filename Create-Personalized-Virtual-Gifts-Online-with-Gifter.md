@@ -1,5 +1,3 @@
-**Create Personalized Virtual Gifts Online with Gifter**
-
 Digital gifting has changed the way people celebrate online. Instead of sending simple text messages or normal greeting cards, people now prefer creative and interactive gifts that feel more personal and memorable. Birthdays, anniversaries, festivals, friendship moments, and romantic occasions are now often celebrated through digital experiences that are fun and meaningful.
 ![Gifter](https://ckbox.cloud/81d6e44b724b1cbdc939/assets/D_etwmS7-f62/images/1536.webp)
 
