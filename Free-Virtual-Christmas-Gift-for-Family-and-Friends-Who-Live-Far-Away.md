@@ -45,4 +45,4 @@ Anywhere you already talk: a family group chat, a private message or an email. T
 4. Does it have to replace a physical present?
 Not at all. Plenty of people send a small parcel and a digital message together, so the message arrives early and builds the excitement.
 
-5. Creating a gift on[ Gifter](https://gifter.live/) is completely free, and so is sharing it. Pick your Christmas theme, write the message you’ve been meaning to send, and give someone far away a reason to smile today.![alt](url)
+5. Creating a gift on[ Gifter](https://gifter.live/) is completely free, and so is sharing it. Pick your Christmas theme, write the message you’ve been meaning to send, and give someone far away a reason to smile today.
